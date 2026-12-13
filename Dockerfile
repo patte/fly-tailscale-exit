@@ -1,4 +1,4 @@
-ARG TSVERSION=1.106.4
+ARG TSVERSION=1.106.5
 ARG TSFILE=tailscale_${TSVERSION}_amd64.tgz
 
 FROM alpine:3.24 AS tailscale
