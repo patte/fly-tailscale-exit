@@ -20,7 +20,7 @@ on:
       - .github/workflows/publish.yml
       - .github/scripts/prune-ghcr.sh
   # Weekly rebuild to pick up alpine base-image patches: the Dockerfile pins
-  # alpine by tag (not digest), so a patch release within 3.23 never changes a
+  # alpine by minor tag (not digest), so a patch release never changes a
   # tracked file and would otherwise never be rebuilt. Mid-week, spaced away
   # from the Sunday 00:00 tailscale auto-update (which triggers its own publish).
   schedule:
