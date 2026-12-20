@@ -8,7 +8,7 @@ If you want to add tailscale to a fly.io application, follow this guide instead:
 
 Features:
 - [x] runs a Tailscale exit node on Fly.io microVMs (real kernel networking, not a userspace proxy)
-- [x] small docker image based on `alpine:3.23`, pulls a pinned `tailscale` release
+- [x] small docker image based on current `alpine`, pulls a pinned `tailscale` release
 - [x] auth via an OAuth client (mints a tagged, ephemeral, pre-approved key) or a plain auth key
 - [x] advertises `--advertise-exit-node`, hostname `fly-<region>`
 - [x] IPv4 + IPv6 forwarding and `MASQUERADE` NAT for egress
